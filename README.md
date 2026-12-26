@@ -23,8 +23,8 @@ A compact Windows overlay that tracks your mobile data usage while you're on cel
 ## Installation
 
 ```bash
-git clone https://github.com/USERNAME/REPO-NAME.git
-cd REPO-NAME
+git clone https://github.com/khelilokba67/data-monitor.git
+cd data-monitor
 ```
 
 ### Quick start
