@@ -85,7 +85,3 @@ A background PowerShell process asks Windows about the current connection (cellu
 ## Contributing
 
 Issues and pull requests are welcome. Fork the repo, create a branch, commit your changes and open a pull request.
-
-## License
-
-No license has been chosen yet.
